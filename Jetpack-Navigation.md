@@ -28,3 +28,8 @@
 * There is an `activity` -> `This activity has a container for the fragment` -> all the screen flows reside in this container
 * In the image above `title_screen` and based on the user action there can be two possibilities of navigation and so on.
 * Here the important thing to note is `backstack` and `navigation` are taken care of by the library, no matter how complex the navigation hierarchy is, a developer can rely on the navigation library.
+
+#### Demo represents how the navigation is used in
+ * **[Navigation Drawer Activity](app/src/main/java/com/demo/code/navigation/activities/NavigationDrawerActivity.kt)**
+ * **[BottomNavigation Activity](app/src/main/java/com/demo/code/navigation/activities/BottomNavigationActivity.kt)**
+ * **[TwoFragmentContainerActivity (To show how the app reacts in such scenario)](app/src/main/java/com/demo/code/navigation/activities/TwoFragmentContainerActivity.kt)**
