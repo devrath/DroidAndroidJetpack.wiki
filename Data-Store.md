@@ -22,5 +22,5 @@
 #### Demo represents how the data-store is used
 * Here we have a fragment where we are storing a value entered in edit-text, on click of save button, We have used global scope here
 * We are displaying the data from the `dataManager` helper class that gets the data from the data store via a flow and displays the data in the text view
-* **[View](app/src/main/java/com/demo/code/dataStore/fragments/preferenceDataStore/PreferenceDataStoreFragment.kt)**
-  <->**[ManagerClass](app/src/main/java/com/demo/code/dataStore/util/DataManager.kt)**
+* **[View](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/dataStore/fragments/preferenceDataStore/PreferenceDataStoreFragment.kt)**
+  <->**[ManagerClass](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/dataStore/util/DataManager.kt)**
