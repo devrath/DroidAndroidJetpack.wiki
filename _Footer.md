@@ -1,1 +1,1 @@
-![Footer](https://github.com/devrath/devrath/blob/master/pagefooter.png)
+![Footer](https://github.com/devrath/devrath/blob/master/images/footer.png)
