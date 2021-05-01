@@ -30,6 +30,6 @@
 * Here the important thing to note is `backstack` and `navigation` are taken care of by the library, no matter how complex the navigation hierarchy is, a developer can rely on the navigation library.
 
 #### Demo represents how the navigation is used in
- * **[Navigation Drawer Activity](app/src/main/java/com/demo/code/navigation/activities/NavigationDrawerActivity.kt)**
- * **[BottomNavigation Activity](app/src/main/java/com/demo/code/navigation/activities/BottomNavigationActivity.kt)**
- * **[TwoFragmentContainerActivity (To show how the app reacts in such scenario)](app/src/main/java/com/demo/code/navigation/activities/TwoFragmentContainerActivity.kt)**
+ * **[Navigation Drawer Activity](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/navigation/activities/NavigationDrawerActivity.kt)**
+ * **[BottomNavigation Activity](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/navigation/activities/BottomNavigationActivity.kt)**
+ * **[TwoFragmentContainerActivity (To show how the app reacts in such scenario)](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/navigation/activities/TwoFragmentContainerActivity.kt)**
