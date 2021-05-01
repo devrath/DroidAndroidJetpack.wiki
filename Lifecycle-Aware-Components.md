@@ -5,8 +5,8 @@
 #### what are life-cycle aware components
 * Life cycle aware components perform actions in response to a change in the status of another component.
 * Components can be such as `activities` and `fragments`
-* They help to produce a better organized and light weight code which is easy to maintain.
-* Most of app components that are defined in the android framework have life cycles attached to them. life cycles are managed by the `operating system`, If the aplication dosen't follow the rules of the `os`, There may be possibility of memory leaks
+* They help to produce a better organized and lightweight code that is easy to maintain.
+* Most of the app components that are defined in the Android framework have life cycles attached to them. life cycles are managed by the `operating system`, If the application doesn't follow the rules of the `os`, There may be the possibility of memory leaks
 
 #### Building blocks of life-cycle aware components
 
@@ -25,8 +25,8 @@ The life-cycle aware components are made of 3 main parts
 * In the activity destruction phase, the `observer events` are triggered followed by the `life-cycle events`
 
 #### Demo represents how the life-cycle aware component is used
-* Here we have an activity that is playing a video using the exo-player, This exoplayer is life-cycle aware 
-* Activity is bound to a life-cycle aware component
+* Here we have an activity that is playing a video using the exo-player, This exo-player is life-cycle aware 
+* Activity is bound to a lifecycle aware component
 * We can observe all the logic of Exoplayer is moved into the life-cycle aware component even though the life cycle is lifecycle aware 
 * This helps to organize our logic separately 
 * **[Exoplayer Activity](https://github.com/devrath/DroidAndroidJetpack/blob/master/app/src/main/java/com/demo/code/lifecycle/activities/ExoplayerActivity.kt)**
