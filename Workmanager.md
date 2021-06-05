@@ -4,6 +4,7 @@
 | [**`Work manager as an assistant`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#work-manager-as-an-assistant) |
 | [**`Work manager's Arsenal`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#work-managers-arsenal) |
 | [**`When to and when not to use work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
+| [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
 
 ### **`Definition`**
 * `Work-Manager` is a new library from `android architecture components`
@@ -34,4 +35,6 @@
   * *Should you need to hand over the task of performing the network request, parsing the retrieved data, and showing inactivity **`->`** No because that can be done in an instant and can be canceled when the application process is removed*.
   * *What about the task of sending the logs to the server, processing and syncing the data, upload a large no of videos and images, and others **`->`** Yes because these might not have to be done instantly*.
   
+### **`Main classes of manager`**
+
 
