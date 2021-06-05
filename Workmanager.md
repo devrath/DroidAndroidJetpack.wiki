@@ -6,6 +6,7 @@
 | [**`When to and when not to use work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
 | [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#main-classes-of-workmanager-implementation) |
 | [**`Types of work manager requests`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
+| [**`Having the unique work manager instance`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
 
 
 ### **`Definition`**
@@ -52,3 +53,12 @@
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/types_of_work_manager.png">
 </p>
 
+### **`Having the unique work manager instance`**
+* We can have a policy in such a way that there will be a unique instance of work manager
+* We can use a work policy for this
+* We have certain options.
+  * `Replace` - > If there exists a work manager with a unique tag we can replace it with a new one.
+  * `Append`  - > If there exists a work manager with a unique tag we can append the existing one with a new one.
+  * `Keep`    - > Ignore the new one and keep the already running one keep running.
+
+### **`Cancel the work manager`**
