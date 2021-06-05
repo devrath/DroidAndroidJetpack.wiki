@@ -5,6 +5,8 @@
 | [**`Work manager's Arsenal`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#work-managers-arsenal) |
 | [**`When to and when not to use work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
 | [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#main-classes-of-workmanager-implementation) |
+| [**`Types of work manager requests`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
+
 
 ### **`Definition`**
 * `Work-Manager` is a new library from `android architecture components`
