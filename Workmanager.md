@@ -1,8 +1,16 @@
+| **`Contents`** |
+| -------------- |
+| [**`Definition`**]() |
+| [**`Work manager as an assistant`**]() |
+| [**`Work manager's Arsenal`**]() |
+| [**`When to and when not to use work manager`**]() |
+
+
 ### **`Definition`**
 * `Work-Manager` is a new library from `android architecture components`
 * It simplifies the work of getting the background tasks done, even if the application gets killed. This is very hard to achieve in the latest android versions using the old android `API's`.
 * It adheres to power-saving features like doze-mode.
-* It is backwards compatible.
+* It is backward compatible.
 
 ### **`Work manager as an assistant`**
 <p align="center">
@@ -23,8 +31,8 @@
 * So we ask `work-manager` on what need to be done and not worrying on how it will be done
 
 ### **`When to and when not to use work manager`**
-* ***Tasks that don't need to be executed instantly needs to be executed in the guarantee that is best suited for the work manager***.
-  * *Should you need to hand over the task of performing the network request, parsing the retrieved data, and showing inactivity **`->`** No because that can be done in an instant and can be cancelled when the application process is removed*.
+* ***Tasks that don't need to be executed instantly need to be executed in the guarantee that is best suited for the work manager***.
+  * *Should you need to hand over the task of performing the network request, parsing the retrieved data, and showing inactivity **`->`** No because that can be done in an instant and can be canceled when the application process is removed*.
   * *What about the task of sending the logs to the server, processing and syncing the data, upload a large no of videos and images, and others **`->`** Yes because these might not have to be done instantly*.
   
 
