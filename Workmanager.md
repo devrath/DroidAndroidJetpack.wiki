@@ -6,7 +6,7 @@
 | [**`When to and when not to use work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
 | [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#main-classes-of-workmanager-implementation) |
 | [**`Types of work manager requests`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
-| [**`Having the unique work manager instance`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
+| [**`Having the unique work manager instance`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#having-the-unique-work-manager-instance) |
 
 
 ### **`Definition`**
@@ -62,3 +62,8 @@
   * `Keep`    - > Ignore the new one and keep the already running one keep running.
 
 ### **`Cancel the work manager`**
+* we can listen to work manager changes using live data and if required we can cancel it 
+* We can find the work manager instance using below options
+  * `cancelUniqueWork()`
+  * `cancelAllWorkByTag()`
+  * `cancelWorkById()`
