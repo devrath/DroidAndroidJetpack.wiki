@@ -7,6 +7,8 @@
 | [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#main-classes-of-workmanager-implementation) |
 | [**`Types of work manager requests`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#types-of-work-manager-requests) |
 | [**`Having the unique work manager instance`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#having-the-unique-work-manager-instance) |
+| [**`Cancel the work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#cancel-the-work-manager
+) |
 
 
 ### **`Definition`**
