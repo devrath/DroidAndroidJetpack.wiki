@@ -4,7 +4,7 @@
 | [**`Work manager as an assistant`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#work-manager-as-an-assistant) |
 | [**`Work manager's Arsenal`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#work-managers-arsenal) |
 | [**`When to and when not to use work manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
-| [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#when-to-and-when-not-to-use-work-manager) |
+| [**`Main classes of manager`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Workmanager#main-classes-of-manager) |
 
 ### **`Definition`**
 * `Work-Manager` is a new library from `android architecture components`
@@ -36,5 +36,13 @@
   * *What about the task of sending the logs to the server, processing and syncing the data, upload a large no of videos and images, and others **`->`** Yes because these might not have to be done instantly*.
   
 ### **`Main classes of manager`**
+
+| **Classes Names** | **Description** |
+| ----------------- | --------------- |
+| *WorkManager* | This is the main class to enqueue the work requests |
+| *Worker* | This is a sub-class that does the background task |
+| *WorkRequest* | This defines the background task |
+| *WorkStatus* | Running, Enqueued, Finished etc. |
+
 
 
