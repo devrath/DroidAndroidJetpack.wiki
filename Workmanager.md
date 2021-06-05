@@ -35,7 +35,7 @@
   * *Should you need to hand over the task of performing the network request, parsing the retrieved data, and showing inactivity **`->`** No because that can be done in an instant and can be canceled when the application process is removed*.
   * *What about the task of sending the logs to the server, processing and syncing the data, upload a large no of videos and images, and others **`->`** Yes because these might not have to be done instantly*.
   
-### **`Main classes of manager`**
+### **`Main classes of WorkManager implementation`**
 
 | **Classes Names** | **Description** |
 | ----------------- | --------------- |
