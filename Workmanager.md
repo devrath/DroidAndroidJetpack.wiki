@@ -45,4 +45,8 @@
 | *WorkStatus* | Running, Enqueued, Finished etc. |
 
 
+### **`Types of work manager requests`**
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/types_of_work_manager.png">
+</p>
 
