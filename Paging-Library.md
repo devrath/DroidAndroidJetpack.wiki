@@ -4,14 +4,14 @@
 
 | Contents of the paging library |
 | ------------------------------ |
-| [**`Introduction`**]() |
-| [**`Recyclerview Introduction`**]() |
-| [**`Issue with a large number of data sets in recycler view`**]() |
-| [**`How paging helps in this`**]() |
-| [**`Paging elements`**]() |
-| [**`Data source types`**]() |
-| [**`Issues associated with earlier way of endless loading`**]() |
-| [**`Using paging instead of endless list functionality`**]() |
+| [**`Introduction`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#introduction) |
+| [**`Recyclerview Introduction`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#recyclerview-introduction) |
+| [**`Issue with a large number of data sets in recycler view`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#issue-with-a-large-number-of-data-sets-in-recycler-view) |
+| [**`How paging helps in this`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-paging-helps-in-this) |
+| [**`Paging elements`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#paging-elements) |
+| [**`Data source types`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source-types) |
+| [**`Issues associated with earlier way of endless loading`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#issues-associated-with-earlier-way-of-endless-loading) |
+| [**`Using paging instead of endless list functionality`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-paging-instead-of-endless-list-functionality) |
 
 
 
@@ -21,6 +21,8 @@
 * When things keep increasing we need to keep in mind not to overload the device itself because the device has limited number of resources.
 * Phone has a very limited amount of real estate available to show the data that is available.
 
+***
+
 ### Recyclerview Introduction
 <p align="center">
   <img width=350 height=400 src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/recyclerview.jpeg">
@@ -29,16 +31,22 @@
 * Instead of created `n-views` for `n-number` of data, using the recycler view we could create few views for `n-number` of data and recycle the views as we scroll along.
 * We can see how this is done in the diagram above.
 
+***
+
 ### Issue with a large number of data sets in recycler view
 * The view sure is recycled and helps in smooth scrolling but the data set is still large this can be handled efficiently.
 * But still the data is in memory say a `list`. If the data set increases to tens and thousands of items, we may run into performance issues.
 * This performance issue is for sure in older android devices.
+
+***
 
 ### How paging helps in this 
 * Paging library helps in fixing this issue in the `data side` by displaying only the data needed currently on the screen display.
 * ***What `view holder` does on the `view side`, the paging does on the data side***
 * Paging library doesn't keep all the data in the memory at once - > Paging library pulls the data from the data source on an as-needed basis.
 * Paging library is designed to particularly operate well on `live data` and `room database`
+
+***
 
 ### Paging elements
 <p align="center">
@@ -52,6 +60,7 @@
 | **` PageList `** | It is like a window to the list of items |
 | **` PageList Adapter `** | It is a subclass of recycler view, that is used to show paged list in recycler views |
 
+***
 
 ### Data source types
 <p align="center">
@@ -64,13 +73,18 @@
 | **` Item Keyed Data Source `** | ` It gives items one by one ` |
 | **` Positional Data Source `** | ` Any number of items from any position ` |
 
+***
+
 ### Issues associated with earlier way of endless loading
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/mobile_server.png">
 </p>
+
 1. We need to keep track of keys so that we can retrieve the next and previous pages.
 2. We need to request the correct next page when the user scrolls at the end of the recycler view. 
 3. We need to prevent duplicate requests.
+
+***
 
 ### Using paging instead of endless list functionality
 * Paging library takes care of all the three points in the issues mentioned.                     
@@ -78,6 +92,8 @@
 * Refreshing of the list is also just a method call involved.
 * We can transform the data using the list transformations using operators like `filter`, `map` etc which can be `flow` or `rx-java`.
 * Adding the list separators is also very much easier.
+
+***
 
                    
 
