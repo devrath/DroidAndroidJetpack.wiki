@@ -26,5 +26,8 @@
 * ***What `view holder` does on the `view side`, the paging does on the data side***
 * Paging library doesn't keep all the data in the memory at once - > Paging library pulls the data from the data source on an as-needed basis.
 
-
+### Paging elements
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/paging_elements.png">
+</p>
 
