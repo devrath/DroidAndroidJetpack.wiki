@@ -31,3 +31,10 @@
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/paging_elements.png">
 </p>
 
+
+| **`Paging element`** | **`Description`** |
+| ---------------- | ------------- |
+| **` Data Source `** | Determines where data comes from, like if it is `room database` or a `network` |
+| **` PageList `** | It is like a window to the list of items |
+| **` PageList Adapter `** | It is a subclass of recycler view, that is used to show paged list in recycler views |
+
