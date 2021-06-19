@@ -38,3 +38,13 @@
 | **` PageList `** | It is like a window to the list of items |
 | **` PageList Adapter `** | It is a subclass of recycler view, that is used to show paged list in recycler views |
 
+
+### Data source types
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/data_source_types.png">
+</p>
+| **`Data source type`** | **`Description`** |
+| ---------------- | ------------- |
+| **` Page Keyed Data Source `** | `Items displayed by page` |
+| **` Item Keyed Data Source `** | `Items displayed by item` |
+| **` Positional Data Source `** | `Any number of items from any position` |
