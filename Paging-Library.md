@@ -50,3 +50,21 @@
 | **` Page Keyed Data Source `** | ` It gives paged items at a time ` |
 | **` Item Keyed Data Source `** | ` It gives items one by one ` |
 | **` Positional Data Source `** | ` Any number of items from any position ` |
+
+### Issues associated with earlier way of endless loading
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/mobile_server.png">
+</p>
+1. We need to keep track of keys so that we can retrieve the next and previous pages.
+2. We need to request the correct next page when the user scrolls at the end of the recycler view. 
+3. We need to prevent duplicate requests.
+
+### Using paging instead of endless list functionality
+* Paging library takes care of all the three points in the issues mentioned.                     
+* Paging keeps track of the loading state, and if there is an error in loading, we can show a view with retry view.
+* Refreshing of the list is also just a method call involved.
+* We can transform the data using the list transformations using operators like `filter`, `map` etc which can be `flow` or `rx-java`.
+* Adding the list separators is also very much easier.
+
+                   
+
