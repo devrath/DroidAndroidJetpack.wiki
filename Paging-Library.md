@@ -25,6 +25,7 @@
 * Paging library helps in fixing this issue in the `data side` by displaying only the data needed currently on the screen display.
 * ***What `view holder` does on the `view side`, the paging does on the data side***
 * Paging library doesn't keep all the data in the memory at once - > Paging library pulls the data from the data source on an as-needed basis.
+* Paging library is designed to particularly operate well on `live data` and `room database`
 
 ### Paging elements
 <p align="center">
@@ -43,8 +44,9 @@
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/data_source_types.png">
 </p>
+
 | **`Data source type`** | **`Description`** |
 | ---------------- | ------------- |
-| **` Page Keyed Data Source `** | `Items displayed by page` |
-| **` Item Keyed Data Source `** | `Items displayed by item` |
-| **` Positional Data Source `** | `Any number of items from any position` |
+| **` Page Keyed Data Source `** | ` It gives paged items at a time ` |
+| **` Item Keyed Data Source `** | ` It gives items one by one ` |
+| **` Positional Data Source `** | ` Any number of items from any position ` |
