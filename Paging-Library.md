@@ -18,7 +18,7 @@
 
 ***
   
-| [Blocks of paging component]() |
+| [Blocks of paging component](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#blocks-of-paging-component) |
 | -------------------------- |
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
 | [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
