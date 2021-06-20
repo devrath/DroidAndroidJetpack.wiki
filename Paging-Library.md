@@ -105,7 +105,7 @@
 | -------------------------- |
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
 | [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
-| [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
+| [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*]() |
 
 ### Data Source
 * Data source is a single source of data - it's the single source of truth. 
@@ -137,4 +137,14 @@
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/proposed_arch.png">
 </p>
 
+### Using the Remote Mediator
+* As mentioned above if we are using just `room` the `paging source` is provided by room by `out-of-the-box`
+```kotlin
+ @Query("SELECT * FROM Movie ORDER BY ranking")
+  fun allMovies(): DataSource.Factory<Int, Movie>
+```
+* If we are using `room` and a network data source we need to use the `remote-mediator`
+* We need to use a class that uses `remote-mediator` class
+* Once we do that we need to over-ride the `load-method`.
+* This `load-method` will be triggered when we require a new data.
 
