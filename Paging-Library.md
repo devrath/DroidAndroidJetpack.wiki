@@ -116,6 +116,8 @@
 | [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-remote-mediator) |
 | [*`Paging Data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#paging-data) |
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
+| [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
+
 
 ### Data Source
 * Data source is a single source of data - it's the single source of truth. 
@@ -219,3 +221,6 @@ PagingConfig(
               jumpThreshold = 0
             )
 ```
+*The Pager returns the flow/observable/flowable/livedata depending on whether we are using coroutines or rxjava this can be used by the UI to display the dat to the end user*
+
+### How the data stream from pager is rendered in UI(RecyclerView)
