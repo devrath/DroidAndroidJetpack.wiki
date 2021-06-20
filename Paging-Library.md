@@ -105,7 +105,7 @@
 | -------------------------- |
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
 | [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
-| [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*]() |
+| [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-remote-mediator) |
 
 ### Data Source
 * Data source is a single source of data - it's the single source of truth. 
@@ -146,5 +146,6 @@
 * If we are using `room` and a network data source we need to use the `remote-mediator`
 * We need to use a class that uses `remote-mediator` class
 * Once we do that we need to over-ride the `load-method`.
-* This `load-method` will be triggered when we require a new data.
+* This `load-method` will be triggered when we require new data.
+
 
