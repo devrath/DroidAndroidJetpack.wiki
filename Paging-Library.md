@@ -122,5 +122,19 @@
 * Because of this when you build a network request, the keys are provided.
 
 ### Challenges faced without a paging library
+* Many times when we need offline support for data once it is retrieved from the server. We call it a `layered data source` which is a combination of `network` and `local data source`.
+* Using the paging this works great together, with fresh data always from the server and sync data retrieved from the local database.
+* This also offers offline support.
+* Without the paging, it's hard to achieve and prone to bugs.
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/supporting_caching.png">
+</p>
+
+* Challenges faced include things like using the connected state is very hard since individual requests can `succeed` or `fail`.
+* Also here we always request data from the network even if the data is available in the cache.
+* So a better solution is always considering the `database` as the `source of truth` and get the data from the database and on `first load` or when the database is exhausted as represented below.
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/proposed_arch.png">
+</p>
 
 
