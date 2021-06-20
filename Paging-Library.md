@@ -116,7 +116,7 @@
 | [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-remote-mediator) |
 | [*`Paging Data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#paging-data) |
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
-| [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
+| [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-the-data-stream-from-pager-is-rendered-in-uirecyclerview) |
 
 
 ### Data Source
@@ -224,3 +224,9 @@ PagingConfig(
 *The Pager returns the flow/observable/flowable/livedata depending on whether we are using coroutines or rxjava this can be used by the UI to display the dat to the end user*
 
 ### How the data stream from pager is rendered in UI(RecyclerView)
+
+* For this purpose we implement **`paging data adapter`**
+* This `paging data adapter` extends the regular RecyclerView adapter and provides all the functionalities of `recycler view` and in addition, it provides ways to handle paging data.
+* In the constructor of the *Paging data adapter* we can even pass diffUitl utility for smoothness to handle abruptness found when an item is removed and `notifydatasetchange()` is applied.
+* We have a `coroutine flow` in the view that `collects` the data from the view model and submits it to the `pager adapter`.
+
