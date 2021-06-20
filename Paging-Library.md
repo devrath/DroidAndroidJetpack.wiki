@@ -118,6 +118,7 @@
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
 | [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-the-data-stream-from-pager-is-rendered-in-uirecyclerview) |
 | [*`How to display header and footer to for the recycler-view`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-to-display-header-and-footer-for-the-recycler-view) |
+| Transforming the data() |
 
 
 ### Data Source
@@ -252,3 +253,9 @@ private fun setupViews() {
      }
 }
 ```
+
+### Transforming the data
+
+* One additional feature useful is the ability to transform the data before it is displayed in the `recycler-view`.
+* Before it's published we can use `map`, `filter` to modify and pass the data to the `recycler-view`.
+* If we are handling the configuration changes, the `transformations` can be expensive so after the transformations are done and just before publishing data we use `cachedin` so that data can be reused in adapter instead of applying the transformations again.
