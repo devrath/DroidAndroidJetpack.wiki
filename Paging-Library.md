@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/paging.png">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/pagingBanner.png">
 </p>
 
 | Contents of the paging library |
