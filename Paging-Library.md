@@ -18,7 +18,7 @@
 
 ***
   
-| Blocks of paging component |
+| [Blocks of paging component]() |
 | -------------------------- |
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
 | [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
@@ -27,7 +27,7 @@
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
 | [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-the-data-stream-from-pager-is-rendered-in-uirecyclerview) |
 | [*`How to display header and footer to for the recycler-view`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-to-display-header-and-footer-for-the-recycler-view) |
-| Transforming the data(https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#transforming-the-data) |
+| [Transforming the data](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#transforming-the-data) |
 
 
 
