@@ -143,9 +143,21 @@
  @Query("SELECT * FROM Movie ORDER BY ranking")
   fun allMovies(): DataSource.Factory<Int, Movie>
 ```
-* If we are using `room` and a network data source we need to use the `remote-mediator`
+* If we are using `room` and a network data source we need to use the `remote-mediator` class
 * We need to use a class that uses `remote-mediator` class
 * Once we do that we need to over-ride the `load-method`.
 * This `load-method` will be triggered when we require new data.
+* The `load-method` is a `suspend` function. meaning we can call other suspend functions in it.
+* Using the `service class` reference from the constructor, we can store it in the database.
+* In the mediator class, we need to tell the paging if there is more data or not in the API.
 
+```kotlin
+val isEndOfThePageAchieved = dataFromApi.isEmpty()
+return MediatorResult.Success(isEndOfThePageAchieved)
+```
+If there is some error or exception, we return the error using 
+```kotlin
+val isEndOfThePageAchieved = dataFromApi.isEmpty()
+return MediatorResult.Error(exception)
+```
 
