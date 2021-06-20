@@ -103,6 +103,14 @@
 
 | Blocks of paging component |
 | -------------------------- |
-| [*`Data Source`*]() |
+| [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
+| [*`Using the paging source`*]() |
 
 ### Data Source
+* Data source is a single source of data - it's the single source of truth. 
+* If you are loading the data from a single source, Be it from `file-system`, `remote-source`, `local-database`, we implement the **`paging source`**
+* If we are using the room, it implements the paging source to help you.
+* If you are fetching the data from the server and storing it locally finally displaying the data to the end-user, We use **`remote-mediator`** that handles the data from the server and maintains a cached local state. 
+
+### Using the paging source
+
