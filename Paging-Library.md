@@ -16,7 +16,7 @@
 
   
 
-### Introduction 
+## Introduction 
 * Our world has become overloaded with data. 
 * data include things like `news feed`, `video`, `music` and more...
 * When things keep increasing we need to keep in mind not to overload the device itself because the device has limited number of resources.
@@ -24,7 +24,7 @@
 
 ***
 
-### Recyclerview Introduction
+## Recyclerview Introduction
 <p align="center">
   <img width=350 height=400 src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/recyclerview.jpeg">
 </p>
@@ -34,14 +34,14 @@
 
 ***
 
-### Issue with a large number of data sets in recycler view
+## Issue with a large number of data sets in recycler view
 * The view sure is recycled and helps in smooth scrolling but the data set is still large this can be handled efficiently.
 * But still the data is in memory say a `list`. If the data set increases to tens and thousands of items, we may run into performance issues.
 * This performance issue is for sure in older android devices.
 
 ***
 
-### How paging helps in this 
+## How paging helps in this 
 * Paging library helps in fixing this issue in the `data side` by displaying only the data needed currently on the screen display.
 * ***What `view holder` does on the `view side`, the paging does on the data side***
 * Paging library doesn't keep all the data in the memory at once - > Paging library pulls the data from the data source on an as-needed basis.
@@ -49,7 +49,7 @@
 
 ***
 
-### Paging elements
+## Paging elements
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/paging_elements.png">
 </p>
@@ -63,7 +63,7 @@
 
 ***
 
-### Data source types
+## Data source types
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/data_source_types.png">
 </p>
@@ -76,7 +76,7 @@
 
 ***
 
-### Issues associated with earlier way of endless loading
+## Issues associated with earlier way of endless loading
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/mobile_server.png">
 </p>
@@ -87,7 +87,7 @@
 
 ***
 
-### Using paging instead of endless list functionality
+## Using paging instead of endless list functionality
 * Paging library takes care of all the three points in the issues mentioned.                     
 * Paging keeps track of the loading state, and if there is an error in loading, we can show a view with retry view.
 * Refreshing of the list is also just a method call involved.
@@ -96,7 +96,9 @@
 
 ***
 
-### Using Paging with -> Local + Remote                 
+## Using Paging with -> Local + Remote                 
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/local_remote_paging.png">
 </p>
+
+
