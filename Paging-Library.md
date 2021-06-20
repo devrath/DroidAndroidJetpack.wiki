@@ -172,7 +172,34 @@ return MediatorResult.Error(exception)
 ### Paging Data
 * `Pager` -> This is the primary entry point for the pager
 * We construct the paging using the `configuration` and the `data source` that makes the pager 
+
+**When the API is the source of truth**
+
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/page_struct.png">
 </p>
 
+```kotlin
+Pager(
+       PagingConfig(pageSize=30)
+     ){
+          CustomPagingSource(apiService)
+      }
+```
+**When we are using a database and API, we consider the database as the source of truth**
+* *In this case we need to pass a remote mediator also along with the config to the paging constructor*  
+
+<p align="center">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/mediator_paging.png">
+</p>
+
+```kotlin
+
+val sourceOfPaging = databaseService.Dao.List
+Pager(
+       PagingConfig(pageSize=30)
+       RemoteMediator(databaseService,remoteService)
+     ){
+          sourceOfPaging
+      }
+```
