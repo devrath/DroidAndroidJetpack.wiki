@@ -113,4 +113,10 @@
 * If you are fetching the data from the server and storing it locally finally displaying the data to the end-user, We use **`remote-mediator`** that handles the data from the server and maintains a cached local state. 
 
 ### Using the paging source
+* To use the paging source we need to extend the `PagingSource` class and override the `load` method which is a `suspend` function.
+* Since this is a suspend function, we can use other suspend functions inside this like getting data from `local database`, `remote-api`, etc.
+* Here we can pass the `prev-page`, `next-page` keys received from the server. 
+* If we don't receive the keys and the `API` is `index-based`, we just use calculate it here.
+* Here we return `data` along with keys wrapped in `load-result`, And we return the `error` if there is any error occured.
+
 
