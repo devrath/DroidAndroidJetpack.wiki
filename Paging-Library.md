@@ -13,7 +13,7 @@
 | [**`Issues associated with earlier way of endless loading`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#issues-associated-with-earlier-way-of-endless-loading) |
 | [**`Using paging instead of endless list functionality`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-paging-instead-of-endless-list-functionality) |
 | [**`Using Paging with -> Local + Remote`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-paging-with---local--remote) |
-| [**`Blocks of paging component`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-paging-with---local--remote) |
+| [**`Blocks of paging component`**](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#blocks-of-paging-component) |
 
   
 
@@ -101,6 +101,10 @@
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/local_remote_paging.png">
 </p>
+
+
+***
+
 
 ### Blocks of paging component
 
