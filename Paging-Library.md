@@ -29,6 +29,7 @@
 <p align="center">
   <img width=350 height=400 src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/recyclerview.jpeg">
 </p>
+
 * On this limited amount of real estate, displaying the data in an efficient manner was solved by the usage of the `view holder pattern` in android.
 * Instead of created `n-views` for `n-number` of data, using the recycler view we could create few views for `n-number` of data and recycle the views as we scroll along.
 * We can see how this is done in the diagram above.
