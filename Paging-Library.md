@@ -173,6 +173,6 @@ return MediatorResult.Error(exception)
 * `Pager` -> This is the primary entry point for the pager
 * We construct the paging using the `configuration` and the `data source` that makes the pager 
 <p align="center">
-  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/paging_desc.png">
+  <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/page_struct.png">
 </p>
 
