@@ -187,7 +187,7 @@ Pager(
       }
 ```
 **When we are using a database and API, we consider the database as the source of truth**
-* *In this case we need to pass a remote mediator also along with the config to the paging constructor*  
+*In this case we need to pass a remote mediator also along with the config to the paging constructor*  
 
 <p align="center">
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/mediator_paging.png">
@@ -203,3 +203,4 @@ Pager(
           sourceOfPaging
       }
 ```
+**Difference you can note in both the above types is as explained in earlier concepts mediator manages the part of handling the caching part, once the data is changed in the database the the observers in the UI will be notified**
