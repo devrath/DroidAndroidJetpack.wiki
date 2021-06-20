@@ -118,5 +118,8 @@
 * Here we can pass the `prev-page`, `next-page` keys received from the server. 
 * If we don't receive the keys and the `API` is `index-based`, we just use calculate it here.
 * Here we return `data` along with keys wrapped in `load-result`, And we return the `error` if there is any error occured.
+* Because of this when you build a network request, the keys are provided.
+
+
 
 
