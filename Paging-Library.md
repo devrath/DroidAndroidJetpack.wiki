@@ -117,6 +117,7 @@
 | [*`Paging Data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#paging-data) |
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
 | [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-the-data-stream-from-pager-is-rendered-in-uirecyclerview) |
+| [*`How to display header and footer to for the recycler-view`*]() |
 
 
 ### Data Source
@@ -230,3 +231,4 @@ PagingConfig(
 * In the constructor of the *Paging data adapter* we can even pass diffUitl utility for smoothness to handle abruptness found when an item is removed and `notifydatasetchange()` is applied.
 * We have a `coroutine flow` in the view that `collects` the data from the view model and submits it to the `pager adapter`.
 
+### How to display header and footer to for the recycler-view
