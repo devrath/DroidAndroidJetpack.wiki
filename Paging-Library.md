@@ -101,4 +101,8 @@
   <img src="https://github.com/devrath/DroidAndroidJetpack/blob/master/images/local_remote_paging.png">
 </p>
 
+| Blocks of paging component |
+| -------------------------- |
+| [*`Data Source`*]() |
 
+### Data Source
