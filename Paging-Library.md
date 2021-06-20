@@ -104,7 +104,8 @@
 | Blocks of paging component |
 | -------------------------- |
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
-| [*`Using the paging source`*]() |
+| [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
+| [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
 
 ### Data Source
 * Data source is a single source of data - it's the single source of truth. 
@@ -117,9 +118,9 @@
 * Since this is a suspend function, we can use other suspend functions inside this like getting data from `local database`, `remote-api`, etc.
 * Here we can pass the `prev-page`, `next-page` keys received from the server. 
 * If we don't receive the keys and the `API` is `index-based`, we just use calculate it here.
-* Here we return `data` along with keys wrapped in `load-result`, And we return the `error` if there is any error occured.
+* Here we return `data` along with keys wrapped in `load-result`, And we return the `error` if there is an error occurred.
 * Because of this when you build a network request, the keys are provided.
 
-
+### Challenges faced without a paging library
 
 
