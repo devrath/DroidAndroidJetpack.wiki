@@ -113,6 +113,7 @@
 | [*`Data Source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#data-source) |
 | [*`Using the paging source`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) |
 | [*`Challenges faced without a paging library`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-paging-source) | [*`Using the Remote Mediator`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-remote-mediator) |
+| [*`Paging Data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#using-the-remote-mediator) |
 
 ### Data Source
 * Data source is a single source of data - it's the single source of truth. 
@@ -167,4 +168,4 @@ If there is some error or exception, we return the error using
 val isEndOfThePageAchieved = dataFromApi.isEmpty()
 return MediatorResult.Error(exception)
 ```
-
+### Paging Data
