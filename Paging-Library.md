@@ -208,3 +208,14 @@ Pager(
 *Difference you can note in both the above types is as explained in earlier concepts mediator manages the part of handling the caching part, once the data is changed in the database the observers in the UI will be notified*
 
 ### Config involved in paging data
+
+```kotlin
+PagingConfig(
+              pageSize = 30,
+              prefetchDistance = 30,
+              enablePlaceHolders = true,
+              initialLoadSize = 30*3,
+              maxSize = PagingConfig.MAX_SIZE_UNBOUNDED
+              jumpThreshold = 0
+            )
+```
