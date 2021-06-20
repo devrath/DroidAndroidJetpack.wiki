@@ -117,7 +117,7 @@
 | [*`Paging Data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#paging-data) |
 | [*`Config involved in paging data`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#config-involved-in-paging-data) |
 | [*`How the data stream from pager is rendered in UI(RecyclerView)`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-the-data-stream-from-pager-is-rendered-in-uirecyclerview) |
-| [*`How to display header and footer to for the recycler-view`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-to-display-header-and-footer-to-for-the-recycler-view) |
+| [*`How to display header and footer to for the recycler-view`*](https://github.com/devrath/DroidAndroidJetpack/wiki/Paging-Library#how-to-display-header-and-footer-for-the-recycler-view) |
 
 
 ### Data Source
@@ -232,3 +232,23 @@ PagingConfig(
 * We have a `coroutine flow` in the view that `collects` the data from the view model and submits it to the `pager adapter`.
 
 ### How to display header and footer for the recycler-view
+
+* Since having a header and footer is not part of the actual `recycler-view` list, paging provides a new adapter for this called *`LoadStateAdapter`*
+* This adapter will be seperate for both header and footer
+* Basically if we have `header`, `footer`, and `list` -> We have three adapters for our `recycler-view` list.
+* We set all the adapters like mentioned below.
+```kotlin
+private fun setupViews() {
+        binding.apply {
+            // Adapter: List of items
+            rvPosts.adapter = adapter
+            // Adapters: Header and Footer item
+            rvPosts.adapter = adapter.withLoadStateHeaderAndFooter(
+                // Header
+                header = RemoteApiLoadingAdapter { adapter.retry() },
+                // Footer
+                footer = RemoteApiLoadingAdapter { adapter.retry() }
+            )
+     }
+}
+```
